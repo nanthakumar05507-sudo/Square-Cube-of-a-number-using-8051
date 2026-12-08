@@ -67,6 +67,7 @@ END
 
 ## OUTPUT
 <img width="1600" height="853" alt="image" src="https://github.com/user-attachments/assets/ebcfafb5-9313-41cb-a1da-dd1e0c5096eb" />
+
 ## RESULT
 Thus, the cube of the given data is calculated using 8051 Keil.
 
